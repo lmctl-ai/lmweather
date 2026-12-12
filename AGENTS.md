@@ -2,6 +2,16 @@
 
 lmweather is a C++ weather and atmosphere simulation host for lmscript (the `wx` API).
 
+## Relationships
+
+```repo-map
+repo: lmctl-ai/lmweather
+depends_on: lmctl-ai/.github, lmctl-ai/lmcode-cpp, lmctl-ai/lmctl, lmctl-ai/lmplot
+dependents: lmctl-ai/lmgallery
+```
+
+## Development
+
 - Project memory: start at `durable-memory/index.md`, then open only the chapters the task needs.
   Chapter 06 covers build and test, 07 covers CI, 09 covers open items.
 - Build and test: `./test.sh` (needs cmake, python3 and an lmscript compiler; `scripts/select-compiler.sh` probes it).
